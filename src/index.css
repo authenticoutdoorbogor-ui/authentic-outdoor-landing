@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-charcoal-950: #09090b;
+  --color-charcoal-900: #0e0e11;
+  --color-charcoal-850: #141418;
+  --color-charcoal-800: #1a1a1f;
+}
+
+@layer base {
+  html {
+    background-color: #0c0c0e;
+    color: #f8f8fa;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle architectural film grain overlay for dark charcoal studio depth */
+.studio-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Signature ambient studio lighting behind the central oval frame */
+.hero-studio-bg {
+  background:
+    radial-gradient(ellipse 46% 58% at 50% 47%, rgba(255, 255, 255, 0.085) 0%, rgba(180, 185, 195, 0.035) 38%, rgba(12, 12, 14, 0) 74%),
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.028) 0%, transparent 45%),
+    radial-gradient(circle at 82% 72%, rgba(255, 255, 255, 0.022) 0%, transparent 48%),
+    linear-gradient(180deg, #111114 0%, #0b0b0d 55%, #09090b 100%);
+}
+
+/* Oval frame interior placeholder atmospheric lighting */
+.oval-placeholder-surface {
+  background:
+    radial-gradient(ellipse 70% 42% at 50% 18%, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.02) 45%, transparent 75%),
+    radial-gradient(ellipse 80% 50% at 50% 88%, rgba(0, 0, 0, 0.72) 0%, transparent 70%),
+    linear-gradient(168deg, #212126 0%, #151519 48%, #0c0c0f 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AUTHENTIC OUTDOOR",
+  "description": "Authentic Outdoor — We are adventure. We are authentic. Modern expedition essentials and outdoor heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
